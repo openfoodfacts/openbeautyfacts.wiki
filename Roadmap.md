@@ -1,0 +1,6 @@
+* Correct metadata for Google search results (#65, #49) and Facebook (#37)
+* Load missing translations (#63)
+* Load states taxonomy (#62, #21)
+* Disable Nutrition facts on the web and in the app (#59)
+* Fix links to mobile apps and shortlinks (#55, #15)
+* Add field for Risk phrases and safety phrases (#47)
